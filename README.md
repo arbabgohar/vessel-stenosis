@@ -61,9 +61,7 @@ Bended the synthetic vessel into a circular arc with a known narrowing. I took s
 | VC-010 | Lengths and diameters scale with voxel spacing, and stenosis stays the same | `test_VC010_spacing_scales_centerline_and_sampling_lengths`, `test_VC010_spacing_scales_profile_without_changing_percent` |
 | VC-011 | Invalid volumes, centerlines, and paths without lumen raise `ValueError` | `test_VC011_invalid_measurement_inputs` |
 
-## Limits
 
-I use synthetic vessels with circular lumens and uniform voxel spacing. The curved phantom has a large bend radius compared with the vessel radius, and the measurement uses intensity thresholding. I haven’t validated it on patient data. This is not a medical device. I use ImFusion for image conversion and a manual viewer check.
 
 ## Learning curve
 
